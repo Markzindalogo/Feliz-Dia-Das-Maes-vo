@@ -1,0 +1,358 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:
+    radial-gradient(circle at top left,#ffd9ec 0%,transparent 30%),
+    radial-gradient(circle at bottom right,#e7c6ff 0%,transparent 30%),
+    linear-gradient(to bottom,#f8e7f1,#f3d5e6);
+
+  font-family:'Poppins',sans-serif;
+
+  overflow-x:hidden;
+
+  color:#4d2d3f;
+
+  position:relative;
+}
+
+/* FLORES */
+.flowers{
+  position:fixed;
+
+  top:20px;
+
+  width:100%;
+
+  text-align:center;
+
+  font-size:2rem;
+
+  opacity:.25;
+
+  pointer-events:none;
+
+  letter-spacing:20px;
+
+  z-index:-1;
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+
+  text-align:center;
+
+  padding:20px;
+
+  position:relative;
+}
+
+.hero::before{
+  content:'';
+
+  position:absolute;
+
+  width:450px;
+  height:450px;
+
+  background:rgba(255,255,255,.35);
+
+  border-radius:50%;
+
+  filter:blur(100px);
+
+  z-index:-1;
+}
+
+.hero h1{
+  font-size:4.5rem;
+
+  font-family:'Caveat',cursive;
+
+  margin-bottom:10px;
+
+  text-shadow:0 0 20px rgba(255,255,255,.8);
+}
+
+.hero p{
+  font-size:1.2rem;
+
+  margin-bottom:30px;
+
+  opacity:.8;
+}
+
+/* BOTÃO PRINCIPAL */
+button{
+  padding:16px 38px;
+
+  border:none;
+
+  border-radius:999px;
+
+  background:linear-gradient(135deg,#d48db8,#b56c9d);
+
+  color:white;
+
+  font-size:1rem;
+
+  cursor:pointer;
+
+  transition:.3s;
+
+  box-shadow:0 10px 25px rgba(181,108,157,.3);
+}
+
+button:hover{
+  transform:scale(1.08);
+
+  box-shadow:0 15px 35px rgba(181,108,157,.4);
+}
+
+/* BOTÃO MÚSICA (GLASSMORPHISM) */
+.music-btn{
+  position:fixed;
+
+  bottom:20px;
+  right:20px;
+
+  padding:12px 18px;
+
+  border:none;
+
+  border-radius:999px;
+
+  background:rgba(255,255,255,0.15);
+
+  color:#4d2d3f;
+
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+
+  border:1px solid rgba(255,255,255,0.35);
+
+  cursor:pointer;
+
+  z-index:999;
+
+  box-shadow:0 8px 25px rgba(0,0,0,0.15);
+
+  transition:.3s;
+}
+
+.music-btn:hover{
+  transform:scale(1.08);
+
+  background:rgba(255,255,255,0.25);
+}
+
+/* GALERIA */
+.gallery{
+  position:relative;
+
+  min-height:1650px;
+
+  padding:100px 20px;
+}
+
+.polaroid{
+  position:absolute;
+
+  width:280px;
+
+  background:linear-gradient(to bottom,#fff,#fafafa);
+
+  border:1px solid rgba(0,0,0,.05);
+
+  padding:15px 15px 60px;
+
+  box-shadow:0 10px 30px rgba(0,0,0,.18);
+
+  transition:.4s;
+}
+
+.polaroid:hover{
+  transform:scale(1.05) rotate(0deg) !important;
+
+  z-index:10;
+
+  box-shadow:0 20px 40px rgba(0,0,0,.25);
+}
+
+.polaroid img{
+  width:100%;
+
+  height:320px;
+
+  object-fit:cover;
+
+  border-radius:2px;
+}
+
+.polaroid p{
+  text-align:center;
+
+  margin-top:20px;
+
+  font-family:'Caveat',cursive;
+
+  font-size:1.5rem;
+
+  color:#5a3a4d;
+}
+
+/* POSIÇÕES */
+.p1{ top:40px; left:8%; transform:rotate(-8deg); }
+.p2{ top:180px; right:10%; transform:rotate(7deg); }
+.p3{ top:430px; left:18%; transform:rotate(-5deg); }
+.p4{ top:700px; right:12%; transform:rotate(10deg); }
+.p5{ top:980px; left:10%; transform:rotate(-10deg); }
+.p6{ top:1220px; right:20%; transform:rotate(5deg); }
+.p7{ top:560px; left:50%; transform:translateX(-50%) rotate(-2deg); z-index:2; }
+
+/* MENSAGEM */
+.message{
+  padding:120px 20px;
+
+  display:flex;
+
+  justify-content:center;
+}
+
+.letter{
+  max-width:750px;
+
+  background:rgba(255,255,255,.6);
+
+  backdrop-filter:blur(12px);
+
+  padding:60px;
+
+  border-radius:35px;
+
+  border:1px solid rgba(255,255,255,.5);
+
+  box-shadow:0 15px 40px rgba(0,0,0,.12);
+}
+
+.letter h2{
+  text-align:center;
+
+  margin-bottom:30px;
+
+  font-family:'Caveat',cursive;
+
+  font-size:3.5rem;
+
+  color:#a45b8d;
+}
+
+.letter p{
+  line-height:2.2;
+
+  font-size:1.05rem;
+}
+
+/* ANIMAÇÃO */
+.hidden{
+  opacity:0;
+
+  transform:translateY(80px);
+
+  pointer-events:none;
+}
+
+.show{
+  opacity:1;
+
+  transform:translateY(0);
+
+  pointer-events:auto;
+
+  transition:1.3s;
+}
+
+/* CORAÇÕES */
+.hearts{
+  position:fixed;
+
+  width:100%;
+  height:100%;
+
+  overflow:hidden;
+
+  pointer-events:none;
+
+  z-index:-1;
+}
+
+.heart{
+  position:absolute;
+
+  bottom:-20px;
+
+  color:white;
+
+  animation:float linear forwards;
+
+  opacity:.8;
+}
+
+@keyframes float{
+  to{
+    transform:translateY(-120vh) rotate(360deg);
+
+    opacity:0;
+  }
+}
+
+/* MOBILE */
+@media(max-width:768px){
+
+  .hero h1{
+    font-size:3.2rem;
+  }
+
+  .hero p{
+    font-size:1rem;
+  }
+
+  .gallery{
+    position:static;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    min-height:auto;
+
+    gap:40px;
+  }
+
+  .polaroid{
+    position:static !important;
+
+    transform:none !important;
+
+    width:90%;
+    max-width:320px;
+  }
+
+  .letter{
+    padding:35px;
+  }
+
+  .letter h2{
+    font-size:2.7rem;
+  }
+
+}
